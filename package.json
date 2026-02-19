@@ -1,0 +1,16 @@
+{
+  "name": "appweb2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vuepress dev docs",
+    "build": "vuepress build docs"
+  },
+  "author": "lengqin1024",
+  "license": "ISC",
+  "devDependencies": {
+    "vuepress": "^2.0.0-beta.66",
+    "vuepress-plugin-sitemap2": "^2.0.0-beta.233"
+  }
+}
